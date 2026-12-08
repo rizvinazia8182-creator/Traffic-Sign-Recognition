@@ -201,7 +201,7 @@ Install the required packages:
 pip install -r requirements.txt
 ```
 
-Install a compatible PyTorch and TorchVision version separately. Refer to the official PyTorch installation instructions for your operating system and hardware.
+Install PyTorch and TorchVision separately using the official PyTorch installation selector. Choose the appropriate installation command based on your operating system and hardware.
 
 ## 11. Running the Project
 

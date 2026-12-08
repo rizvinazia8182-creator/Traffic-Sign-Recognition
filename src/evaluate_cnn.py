@@ -117,7 +117,23 @@ print(f"Test Accuracy: {accuracy * 100:.2f}%")
 
 # 8. Generate a detailed classification report.
 print("\nClassification Report:")
-print(classification_report(all_labels, all_predictions, zero_division=0))
+
+report = classification_report(
+    all_labels,
+    all_predictions,
+    zero_division=0
+)
+
+print(report)
+
+# Save the classification report.
+OUTPUT_DIR = PROJECT_ROOT / "project_results" / "CNN_classification_results"
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+with open(OUTPUT_DIR / "classification_report.txt", "w") as file:
+    file.write(report)
+
+print("Classification report saved successfully.")
 
 # 9. Generate the confusion matrix.
 cm = confusion_matrix(all_labels, all_predictions)
