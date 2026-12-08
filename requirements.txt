@@ -1,0 +1,22 @@
+
+# Traffic Sign Recognition Project
+
+# Object detection
+ultralytics==8.4.183
+
+# Image processing
+opencv-python==5.0.0.93
+Pillow==13.0.0
+
+# Data processing
+numpy==2.5.4
+pandas==3.0.6
+
+# Machine learning
+scikit-learn==1.9.1
+
+# Visualization
+matplotlib==3.11.2
+
+# Configuration files
+PyYAML==6.0.3

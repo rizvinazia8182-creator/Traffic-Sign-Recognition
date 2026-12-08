@@ -1,0 +1,50 @@
+
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# YOLO training and prediction outputs
+runs/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Dataset folders
+data/detection/FullIJCNN2013_main/
+data/detection/images/
+data/detection/labels/
+data/detection/my_test_images/
+data/detection/my_test_videos/
+data/detection/yolo_dataset/
+data/detection/yolo_labels/
+
+# Processed and raw datasets
+data/processed/
+data/raw/
+
+# Temporary files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+# Additional generated data and outputs
+data/raw/
+data/processed/
+data/detection/images/
+data/detection/labels/
+data/detection/yolo_labels/
+data/detection/my_test_images/
+outputs/
+
+# Additional trained model weights
+*.pth
