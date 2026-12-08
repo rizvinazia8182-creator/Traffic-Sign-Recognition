@@ -165,7 +165,8 @@ Traffic_Sign_Recognition/
 ├── test/
 ├── weights/
 ├── .gitignore
-└── requirements.txt
+├── requirements.txt
+└── yolo11n.pt
 ```
 
 ## 10. Installation
@@ -173,13 +174,13 @@ Traffic_Sign_Recognition/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rizvinazia8182-creator/Traffic-Sign-Recognition.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd Traffic_Sign_Recognition
+cd Traffic-Sign-Recognition
 ```
 
 Create a virtual environment:
